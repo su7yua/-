@@ -1,0 +1,14 @@
+git config --global user.name "Ваше Имя"
+git config --global user.email "ваш@email.com"
+cd my_project
+git init
+git add .
+git commit -m "Initial commit"
+git checkout -b new-design
+body { background-color: lightblue; }
+git add style.css
+git commit -m "Изменил цвет фона"
+git checkout main
+git merge new-design
+git remote add origin https://github.com/<ваш_логин>/<название_проекта>.git
+git push -u origin main
